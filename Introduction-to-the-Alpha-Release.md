@@ -199,7 +199,7 @@ As this is an alpha release, we're eagerly looking for feedback from the communi
 * Certification / compliance concerns.
 * Prioritization of roadmap items above.
 
-You can reach us at <some email address>
+You can reach us at [office@bouncycastle.org](mailto:office@bouncycastle.org) or [mike@bouncycastle.org](mailto:mike@bouncycastle.org).
 
 Sincerely,
 Mike Ounsworth (lead maintainer of BC-Rust), on behalf of the Legion of the Bouncy Castle and the entire Bouncy Castle community
