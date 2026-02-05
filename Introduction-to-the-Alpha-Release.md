@@ -163,6 +163,9 @@ We're also including a few other bells-and-whistles and hygiene items such as be
 
 # Roadmap
 
+> [!NOTE]
+> An updated version of this roadmap is available here: https://github.com/bcgit/bc-rust/wiki/Bouncy-Castle-Rust-Roadmap
+
 This alpha release includes the following cryptographic primitives:
 
 * Hex (constant-time)
@@ -199,7 +202,7 @@ As this is an alpha release, we're eagerly looking for feedback from the communi
 * Certification / compliance concerns.
 * Prioritization of roadmap items above.
 
-You can reach us at [office@bouncycastle.org](mailto:office@bouncycastle.org) or [mike@bouncycastle.org](mailto:mike@bouncycastle.org).
+You can reach us at [office@bouncycastle.org](mailto:office@bouncycastle.org) or [mike@bouncycastle.org](mailto:mike@bouncycastle.org), about anything from bugs, feature and design suggestions, opportunities to sponsor this project, or to purchase support contracts and arrange for FIPS certification.
 
 Sincerely,
 Mike Ounsworth 
