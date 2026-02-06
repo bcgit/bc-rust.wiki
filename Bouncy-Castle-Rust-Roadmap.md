@@ -3,12 +3,13 @@
 This alpha release includes the following cryptographic primitives:
 
 * Hex (constant-time)
-* Base64 (both performant and constant-time variants)
+* Base64 (constant-time)
 * SHA-2
 * SHA-3
 * HMAC
 * HKDF
 * The NIST HashDRBG random number generator
+* Provider-style factory objects, and a command-line interface for all of the above.
 
 But more than anything, the alpha release focuses on the design of the public trait and error type system contained in the `core-interface` sub-crate.
 
