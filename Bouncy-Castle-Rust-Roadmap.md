@@ -15,7 +15,7 @@ But more than anything, the alpha release focuses on the design of the public tr
 
 Next up will be to round out the set of cryptographic primitives:
 
-* Block ciphers (AES)
+* Block ciphers (AES and maybe ascon)
 * Signatures (Ed25519, Ed448, ML-DSA, SLH-DSA)
 * Key Establishment (X25519, X448, ML-KEM)
 
