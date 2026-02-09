@@ -26,6 +26,7 @@ After that, we'll tackle in some kind of order (depending on public interest and
 * PKIX (DER, X.509, CMS, CMP)
 * TLS 1.3
 * JWT & CWT
+* PKCS#11 passthrough -- ie high-level APIs work the same regardless of whether it's using local software keys and crypto, or hardware-backed crypto.
 * FIPS certification framework and test harnesses
 * Refining the library's build system (no_std, feature granularity, build and release packaging, etc)
 
