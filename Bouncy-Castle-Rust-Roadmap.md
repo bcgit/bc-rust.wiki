@@ -9,6 +9,7 @@ This alpha release includes the following cryptographic primitives:
 * HMAC
 * HKDF
 * The NIST HashDRBG random number generator
+* ML-DSA
 * Provider-style factory objects, and a command-line interface for all of the above.
 
 But more than anything, the alpha release focuses on the design of the public trait and error type system contained in the `core-interface` sub-crate.
@@ -16,7 +17,7 @@ But more than anything, the alpha release focuses on the design of the public tr
 Next up will be to round out the set of cryptographic primitives:
 
 * Block ciphers (AES and maybe ascon)
-* Signatures (Ed25519, Ed448, ML-DSA, SLH-DSA)
+* Signatures (Ed25519, Ed448, SLH-DSA)
 * Key Establishment (X25519, X448, ML-KEM)
 
 (yes, you have noticed that RSA, ECDSA and ECDH are not on the list. I suppose we could, but we'd really rather not.)
