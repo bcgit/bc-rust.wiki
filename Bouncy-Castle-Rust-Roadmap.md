@@ -10,6 +10,7 @@ This alpha release includes the following cryptographic primitives:
 * HKDF
 * The NIST HashDRBG random number generator
 * ML-DSA
+* ML-DSA_lowmemory
 * Provider-style factory objects, and a command-line interface for all of the above.
 
 But more than anything, the alpha release focuses on the design of the public trait and error type system contained in the `core-interface` sub-crate.
