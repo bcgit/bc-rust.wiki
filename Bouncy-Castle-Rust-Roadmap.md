@@ -27,6 +27,7 @@ Stretch goals for 1.0 release:
 * SLH-DSA
 * LMS/HSS, XMSS -- implementing the verifier is probably higher priority than a signer since signers should probably use HSMs)
 * Merkle Tree Certificates
+* HQC, FrodoKEM
 
 
 After that, we'll tackle in some kind of order (depending on public interest and funding):
