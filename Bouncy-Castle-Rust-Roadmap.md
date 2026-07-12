@@ -19,9 +19,10 @@ But more than anything, the alpha release focuses on the design of the public tr
 
 Next up will be to round out the set of cryptographic primitives:
 
-* Block ciphers (AES and maybe ASCON)
+* Block ciphers (AES and maybe ASCON and ChaChaPoly1305)
 * Signatures (RSA, ECDSA, Ed25519, Ed448)
 * Key Establishment (RSA, ECDH, X25519, X448)
+* Hybrids / composites of the above
 
 Stretch goals for 1.0 release:
 * SLH-DSA
@@ -35,10 +36,13 @@ After that, we'll tackle in some kind of order (depending on public interest and
 * PKIX (DER, X.509, CMS, CMP)
 * integration with openssl and rustls for TLS 1.3
 * PKCS#11 passthrough -- ie high-level APIs work the same regardless of whether it's using local software keys and crypto, or hardware-backed crypto.
-* FIPS certification framework and test harnesses
 * Softening the `#[forbid(unsafe)` stance to be able to make use of hardware acceleration such as AVX, AESNI, SHA2. Will require some formal methods work.
 * JWT & CWT
 * Refining the library's build system (no_std, feature granularity, build and release packaging, etc)
+
+## FIPS Certification
+
+Bouncy Castle Rust is built to be FIPS certified, so as soon as we have a stable set of cryptographic algorithms, we will be first obtaining an ACVP certificate and then beginning the (long) process of obtaining a CMVP certificate. Hopefully we will be in a position to begin this by the end of 2026, but it will depend on our progress at completing the cryptographic algorithms.
 
 # Community feedback is most welcome!
 
