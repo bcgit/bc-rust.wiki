@@ -29,6 +29,7 @@ Stretch goals for 1.0 release:
 * LMS/HSS, XMSS -- implementing the verifier is probably higher priority than a signer since signers should probably use HSMs)
 * Merkle Tree Certificates
 * HQC, FrodoKEM
+* Password hashing: PBKDF2, Argon2
 
 
 After that, we'll tackle in some kind of order (depending on public interest and funding):
