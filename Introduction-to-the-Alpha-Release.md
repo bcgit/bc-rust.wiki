@@ -1,5 +1,5 @@
 
-| :exclamation:  This page is a general introduction to the Bouncy Castle Rust, written at the time of the 0.1.0 release and may be out of date. See the more recent release blogs.   |
+| :exclamation:  This page is a general introduction to the Bouncy Castle Rust library, written at the time of the 0.1.0 release and may be out of date. See the more recent release blogs.   |
 |----------------------------------------------|
 
 
