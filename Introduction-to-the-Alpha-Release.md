@@ -1,3 +1,8 @@
+
+| :exclamation:  This page is a general introduction to the Bouncy Castle Rust, written at the time of the 0.1.0 release and may be out of date. See the more recent release blogs.   |
+|----------------------------------------------|
+
+
 The Legion of the Bouncy Castle is pleased to (finally) be releasing an alpha version of a brand new, from-scratch, Bouncy Castle cryptography library written natively in Rust.
 
 # Why a new BC in Rust?
