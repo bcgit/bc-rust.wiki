@@ -35,6 +35,7 @@ Next up:
 
 * Ed25519 and Ed448; X448
 * RSA key transport
+* Password hashing: PBKDF2, Scrypt, Argon2
 * Hybrids / composites of the above
 * no_std for the core crates, and feature granularity
 
@@ -43,7 +44,7 @@ Stretch goals for 1.0 release:
 * LMS/HSS, XMSS -- implementing the verifier is probably higher priority than a signer since signers should probably use HSMs)
 * Merkle Tree Certificates
 * HQC, FrodoKEM
-* Password hashing: PBKDF2, Argon2
+
 
 
 After that, we'll tackle in some kind of order (depending on public interest and funding):
