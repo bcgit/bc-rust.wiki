@@ -1,28 +1,41 @@
 # Roadmap
 
-This alpha release includes the following cryptographic primitives:
+Bouncy Castle Rust is at 0.1.3alpha (see [[0.1.3alpha Is Released]]), with 0.1.4alpha in progress on the
+`release/0.1.4alpha` branch. The alpha releases focus on the design of the public trait and error type system in the
+`core` sub-crate (`bouncycastle-core`): algorithms are reached through key objects that hand out workers, every
+sensitive buffer is typed `KeyMaterial`, and what is only safe when composed correctly lives under `hazmat`.
 
-* Hex (constant-time)
-* Base64 (constant-time)
-* SHA-2
-* SHA-3
-* HMAC
-* HKDF
+Released so far (0.1.3alpha):
+
+* Hex and Base64 (constant-time)
+* SHA-2 (including SHA-512/224 and SHA-512/256), SHA-3 and SHAKE, and the SP 800-185 functions cSHAKE, KMAC,
+  TupleHash and ParallelHash
+* SM3
+* HMAC and HKDF, generic over the hash
+* AES (bit-sliced, constant-time) in ECB, CBC, CFB, CFB8, CTR, CCM and GCM, with CMAC and GMAC, on a `cipher`
+  crate of modes generic over the block cipher
+* Ascon-AEAD128, Ascon-Hash256, Ascon-XOF128 and Ascon-CXOF128
 * The NIST HashDRBG random number generator
-* ML-DSA
-* ML-DSA_lowmemory
-* ML-KEM
-* ML-KEM_lowmemory
-* Provider-style factory objects, and a command-line interface for all of the above.
+* ML-DSA and ML-KEM, each in a standard and a low-memory implementation
+* Provider-style factory objects, and a command-line interface for all of the above
 
-But more than anything, the alpha release focuses on the design of the public trait and error type system contained in the `core-interface` sub-crate.
+On the 0.1.4alpha branch, or in review for it:
 
-Next up will be to round out the set of cryptographic primitives:
+* Block ciphers: ARIA, Camellia, SM4 and Triple-DES, constant-time and table-free, under the same modes as AES;
+  AES, ARIA, Camellia and SM4 key wrap (KW and KWP) and TDES TKW
+* ChaCha20, Poly1305 and ChaCha20-Poly1305
+* Signatures: ECDSA over P-256, P-384, P-521, secp256k1 and the brainpool curves, on a constant-time `ec` crate;
+  SM2; RSASSA-PKCS1-v1_5 and RSASSA-PSS
+* Key establishment: ECC CDH over the same seven curves with the X9.63 KDF, X25519, and ML-KEM with its shared
+  secret derived through HKDF; the key-agreement and KEM operations move onto the key objects as signing did
+* BLAKE2b, BLAKE2s and BLAKE3
 
-* Block ciphers (AES and maybe ASCON and ChaChaPoly1305)
-* Signatures (RSA, ECDSA, Ed25519, Ed448)
-* Key Establishment (RSA, ECDH, X25519, X448)
+Next up:
+
+* Ed25519 and Ed448; X448
+* RSA key transport
 * Hybrids / composites of the above
+* no_std for the core crates, and feature granularity
 
 Stretch goals for 1.0 release:
 * SLH-DSA
@@ -39,7 +52,7 @@ After that, we'll tackle in some kind of order (depending on public interest and
 * PKCS#11 passthrough -- ie high-level APIs work the same regardless of whether it's using local software keys and crypto, or hardware-backed crypto.
 * Softening the `#[forbid(unsafe)` stance to be able to make use of hardware acceleration such as AVX, AESNI, SHA2. Will require some formal methods work.
 * JWT & CWT
-* Refining the library's build system (no_std, feature granularity, build and release packaging, etc)
+* Refining the library's build system (build and release packaging, etc)
 
 ## FIPS Certification
 
