@@ -26,8 +26,9 @@ On the 0.1.4alpha branch, or in review for it:
 * ChaCha20, Poly1305 and ChaCha20-Poly1305
 * Signatures: ECDSA over P-256, P-384, P-521, secp256k1 and the brainpool curves, on a constant-time `ec` crate;
   SM2; RSASSA-PKCS1-v1_5 and RSASSA-PSS
-* Key establishment: ECC CDH over the same seven curves with the X9.63 KDF, X25519, and ML-KEM with its shared
-  secret derived through HKDF; the key-agreement and KEM operations move onto the key objects as signing did
+* Key establishment: ECC CDH over the same seven curves with the X9.63 KDF, X25519, RSASVE (SP 800-56B Rev. 2
+  Section 7.2.1, RSA secret-value encapsulation as a KEM over RSA-2048 to 8192), and ML-KEM with its shared secret
+  derived through HKDF; the key-agreement and KEM operations move onto the key objects as signing did
 * BLAKE2b, BLAKE2s and BLAKE3
 
 Next up:
