@@ -1,43 +1,35 @@
 # Roadmap
 
-Bouncy Castle Rust is at 0.1.3alpha (see [[0.1.3alpha Is Released]]), with 0.1.4alpha in progress on the
-`release/0.1.4alpha` branch. The alpha releases focus on the design of the public trait and error type system in the
-`core` sub-crate (`bouncycastle-core`): algorithms are reached through key objects that hand out workers, every
-sensitive buffer is typed `KeyMaterial`, and what is only safe when composed correctly lives under `hazmat`.
+Bouncy Castle Rust is at 0.1.4alpha (see [[0.1.4alpha Is Released]]). The alpha releases focus on the design of the
+public trait and error type system in the `core` crate (`bouncycastle-core`): algorithms are reached through key
+objects that hand out workers, every sensitive buffer is typed `KeyMaterial`, and what is only safe when composed
+correctly lives under `hazmat`.
 
-Released so far (0.1.3alpha):
+Released so far (0.1.4alpha):
 
 * Hex and Base64 (constant-time)
-* SHA-2 (including SHA-512/224 and SHA-512/256), SHA-3 and SHAKE, and the SP 800-185 functions cSHAKE, KMAC,
-  TupleHash and ParallelHash
-* SM3
-* HMAC and HKDF, generic over the hash
-* AES (bit-sliced, constant-time) in ECB, CBC, CFB, CFB8, CTR, CCM and GCM, with CMAC and GMAC, on a `cipher`
-  crate of modes generic over the block cipher
-* Ascon-AEAD128, Ascon-Hash256, Ascon-XOF128 and Ascon-CXOF128
+* SHA-1 (interoperation only), SHA-2, SHA-3 and SHAKE, the SP 800-185 functions cSHAKE, KMAC, TupleHash and
+  ParallelHash, SM3, RIPEMD, BLAKE2b, BLAKE2s and BLAKE3
+* HMAC and HKDF, generic over the hash; PBKDF2, scrypt, the SP 800-108 KDFs, the X9.63 KDF and the SP 800-56C
+  one-step KDF
+* Block ciphers, bit-sliced and constant-time: AES, ARIA, Camellia, SM4 and Triple-DES, in ECB, CBC, CFB, CFB8, OFB,
+  CTR, CCM and GCM, with CMAC, GMAC and key wrap (KW, KWP, TKW); AES-XTS and AES-GCM-SIV
+* Ascon-AEAD128, Ascon-Hash256, Ascon-XOF128 and Ascon-CXOF128; ChaCha20, Poly1305 and ChaCha20-Poly1305
+* Signatures: ML-DSA and HashML-DSA (each in a standard and a low-memory form), ECDSA over P-256, P-384, P-521,
+  secp256k1 and the brainpool curves, SM2, Ed25519 and Ed448 (with their pre-hash forms), RSASSA-PKCS1-v1_5 and
+  RSASSA-PSS
+* Key establishment: ML-KEM (standard and low-memory, raw or through HKDF), ECC CDH over the same seven curves,
+  X25519 and X448, DHKEM, HPKE, RSASVE and RSAES-OAEP; SM2 public key encryption
 * The NIST HashDRBG random number generator
-* ML-DSA and ML-KEM, each in a standard and a low-memory implementation
-* Provider-style factory objects, and a command-line interface for all of the above
-
-On the 0.1.4alpha branch, or in review for it:
-
-* Block ciphers: ARIA, Camellia, SM4 and Triple-DES, constant-time and table-free, under the same modes as AES;
-  AES, ARIA, Camellia and SM4 key wrap (KW and KWP) and TDES TKW
-* ChaCha20, Poly1305 and ChaCha20-Poly1305
-* Signatures: ECDSA over P-256, P-384, P-521, secp256k1 and the brainpool curves, on a constant-time `ec` crate;
-  SM2; RSASSA-PKCS1-v1_5 and RSASSA-PSS
-* Key establishment: ECC CDH over the same seven curves with the X9.63 KDF, X25519, RSASVE (SP 800-56B Rev. 2
-  Section 7.2.1, RSA secret-value encapsulation as a KEM over RSA-2048 to 8192), and ML-KEM with its shared secret
-  derived through HKDF; the key-agreement and KEM operations move onto the key objects as signing did
-* BLAKE2b, BLAKE2s and BLAKE3
+* `no_std` for every library crate, with `std` and `alloc` features
+* A command-line interface for all of the above but HPKE
 
 Next up:
 
-* Ed25519 and Ed448; X448
-* RSA key transport
-* Password hashing: PBKDF2, Scrypt, Argon2
+* Argon2
 * Hybrids / composites of the above
-* no_std for the core crates, and feature granularity
+* An HPKE command in the CLI
+* Feature granularity
 
 Stretch goals for 1.0 release:
 * SLH-DSA
